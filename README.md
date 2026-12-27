@@ -26,7 +26,7 @@ npm install
 Publish a GitHub Release whose tag is the version (`v1.2.3`). The workflow builds the module and attaches `module.json` and `module.zip`. The repository must be public, because Foundry downloads both without signing in.
 
 - **Not on Foundry's package list**: nothing to set up. Give users `https://github.com/<owner>/<repo>/releases/latest/download/module.json` to paste into "Manifest URL" in Foundry's installer. Foundry finds updates at the same address.
-- **On the package list**: save the package's "Package Release Token", from its edit page on foundryvtt.com, as the repository secret `FOUNDRY_RELEASE_TOKEN`. Each release is then registered as well, except pre-releases. To register a release made before the secret was set, run the workflow by hand with its tag and turn the dry run off.
+- **On the package list**: save the package's "Package Release Token", from its edit page on foundryvtt.com, as the repository secret `FOUNDRY_RELEASE_TOKEN`. Each release is then registered as well, a pre-release once it becomes a full release. To register a release made before the secret was set, run the workflow by hand with its tag and turn the dry run off.
 
 ## Lint
 
