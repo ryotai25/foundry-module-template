@@ -1,0 +1,20 @@
+# Shared files of small Foundry VTT modules, built with tsc alone.
+_min_copier_version: "9.19.2"
+_subdirectory: template
+_answers_file: .copier-answers.yml
+# Delimiters that do not collide with ${{ }} in GitHub Actions.
+_envops:
+  variable_start_string: "[["
+  variable_end_string: "]]"
+  block_start_string: "[%"
+  block_end_string: "%]"
+  comment_start_string: "[#"
+  comment_end_string: "#]"
+  keep_trailing_newline: true
+
+package_name:
+  type: str
+  help: Package name, such as foundry-my-module
+description:
+  type: str
+  help: One-line description

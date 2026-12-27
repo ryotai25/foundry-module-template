@@ -1,0 +1,16 @@
+{
+  "name": "[[ package_name ]]-e2e-tests",
+  "private": true,
+  "description": "Tests of [[ package_name ]] on a real Foundry server.",
+  "type": "module",
+  "scripts": {
+    "test": "foundryvtt-e2e test",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "oxlint --type-aware --deny-warnings",
+    "check": "npm run typecheck && npm run lint"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@ryotai25/foundryvtt-e2e": "file:../../../foundryvtt-e2e"
+  }
+}
