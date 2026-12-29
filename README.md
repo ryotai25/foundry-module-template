@@ -34,7 +34,7 @@ Every module starts from the same `.oxlintrc.json`. A module may change it, and 
 
 ## Limits
 
-The tests in `tests/e2e` run on a real Foundry server with `foundryvtt-e2e`, which is not published yet, so for now they run only with a copy of that tool beside the module. The other checks, CI and releases work without it.
+The tests in `tests/e2e` run on a real Foundry server with [foundryvtt-e2e](https://github.com/ryotai25/foundryvtt-e2e). They need a licensed Foundry and Chrome, so they do not run in CI. The other checks, CI and releases work without them.
 
 ## Changing the template
 
